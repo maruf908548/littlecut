@@ -1,0 +1,22 @@
+{
+  "name": "littlecut",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn long videos and live streams into captioned vertical clips, ready to post.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check src/store.js && node --check src/templates.js && node --check src/ai.js && node --check src/discover.js && node --check src/youtube.js && node --check src/render.js",
+    "lint": "node --check server.js && node --check src/store.js && node --check src/templates.js && node --check src/ai.js && node --check src/discover.js && node --check src/youtube.js && node --check src/render.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  }
+}
